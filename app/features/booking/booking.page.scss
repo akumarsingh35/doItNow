@@ -1,0 +1,28 @@
+.booking-header ion-toolbar {
+  --background: #f3f4f9;
+  --border-width: 0;
+  --min-height: 60px;
+  --padding-start: 8px;
+  --padding-end: 12px;
+}
+
+.booking-header ion-title {
+  color: #1a223d;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.booking-header ion-back-button {
+  --color: #1a223d;
+}
+
+.booking-content {
+  --background: #f3f4f9;
+  font-family:
+    'Nunito Sans',
+    'Avenir Next',
+    'Segoe UI',
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+}
